@@ -1,0 +1,14 @@
+# Runtime data and credentials
+data/*.db
+!data/fpk.example.db
+data/*.db-*
+data/*.sqlite*
+data/cadangan/
+backup-*/
+*.env
+.env.*
+!*.env.example
+node_modules/
+.next/
+__pycache__/
+*.pyc

@@ -1,0 +1,1 @@
+{"name":"fpk-3000","private":true,"scripts":{"dev":"python -I app.py","start":"python -I app.py"}}

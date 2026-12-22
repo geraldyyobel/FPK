@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+body { background: #f3f6fb; color: #0f172a; }
+
+@layer components {
+  .soft-card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+  }
+}
+@media print {
+  .no-print { display: none !important; }
+}
+
+@page { size: A4 portrait; margin: 0; }
+@media print {
+  html, body { background: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body * { visibility: hidden !important; }
+  #infographic-sheet, #infographic-sheet * { visibility: visible !important; }
+  #infographic-sheet { position: absolute; left: 0; top: 0; width: 210mm !important; box-shadow: none !important; }
+  #infographic-sheet section { break-inside: avoid; page-break-inside: avoid; }
+}

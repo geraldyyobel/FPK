@@ -1,0 +1,5 @@
+FPK 3000 | SQLite dan akun admin lokal
+Tutup server lama bila masih aktif. Klik Jalankan.bat atau jalankan npm run dev dari folder utama FPK-3000. Python 3.12 sudah tersedia pada PC ini. Tidak perlu Docker atau npm install. Browser akan membuka localhost:3000 atau port lain jika port 3000 tidak tersedia. Gunakan alamat yang muncul di terminal. Tekan Ctrl+C untuk berhenti.
+Saat pertama dibuka, segera buat akun admin lokal dengan alamat email dan kata sandi minimal 12 karakter. Hanya satu akun admin. Tidak ada email verifikasi atau reset. Sesi berakhir setelah 8 jam, login baru, logout, atau server berhenti.
+Salinan data awal berasal dari FPK-Nasional-Lokal/data/fpk.db. Data tidak tersinkron dengan aplikasi lama. Cadangkan data/fpk.db setelah menutup aplikasi. Berkas ini memuat data dan hash kata sandi admin. Siapa pun yang dapat membaca file SQLite bisa membaca data langsung. Simpan di folder pribadi.
+Sumber frontend Next.js ada di frontend. Jalankan npm ci lalu npm run build di frontend jika perlu membangun ulang, dan salin isi out ke web. Gunakan server Python di folder utama untuk menjalankan aplikasi lengkap.
